@@ -1,0 +1,84 @@
+Licença de uso do Iryx Web Browser
+Versão de 1º de dezembro de 2026
+
+Copyright (c) 2026 IRYX LTDA (CNPJ 69.582.309/0001-33). Todos os direitos reservados.
+
+O Iryx Web Browser (o "programa") é um programa de computador da IRYX LTDA.
+Esta licença é o contrato de uso do programa (Lei nº 9.609/1998, art. 9º).
+Ao instalar ou usar o programa, você aceita esta licença.
+
+
+1. O que você pode fazer
+
+1.1. Baixar o programa na página oficial e instalar nos seus computadores.
+1.2. Usar o programa de graça, para fins pessoais ou de trabalho.
+1.3. Guardar uma cópia de segurança do instalador, só para você.
+1.4. Indicar o programa a outras pessoas pelo link da página oficial.
+
+
+2. O que você não pode fazer
+
+2.1. Copiar, distribuir, vender, alugar ou emprestar o programa ou partes dele,
+     inclusive em sites de download e junto com outros programas.
+2.2. Modificar o programa ou criar outro programa a partir dele, do código,
+     das telas ou das imagens dele.
+2.3. Extrair, descompilar ou desmontar o programa para copiar ou reaproveitar
+     o código.
+2.4. Tirar ou esconder os avisos de autoria, de licença ou de marca.
+2.5. Usar o nome ou a marca Iryx em outro produto, ou de um jeito que faça
+     alguém pensar que o produto é da IRYX LTDA.
+
+
+3. O que a lei garante a você
+
+Esta licença não tira os direitos que o art. 6º da Lei nº 9.609/1998 garante,
+como a cópia de segurança.
+
+
+4. Componentes de terceiros
+
+O programa usa componentes de terceiros, cada um com a licença dele, por
+exemplo o Electron, o Chromium e os ícones Lucide. Os avisos dessas licenças
+vêm junto com o programa. Esta licença não muda os direitos que essas
+licenças dão sobre esses componentes.
+
+
+5. Atualizações
+
+O programa procura versões novas na página oficial e pergunta antes de baixar.
+Cada versão vem com a licença que vale para ela.
+
+
+6. Sem garantia
+
+O programa é oferecido como está. A IRYX LTDA não garante que ele funcione
+sem erros ou sem interrupções. A IRYX LTDA responde só nos limites que a lei
+determina.
+
+
+7. Fim da licença
+
+Se você descumprir esta licença, ela deixa de valer para você. Nesse caso,
+pare de usar o programa e apague as cópias que tiver.
+
+
+8. Lei e foro
+
+Esta licença segue a lei brasileira, em especial a Lei nº 9.609/1998 (Lei do
+Software) e a Lei nº 9.610/1998 (Lei de Direitos Autorais). Fica eleito o foro
+de Brasília, DF, salvo quando a lei garantir a você o foro do seu domicílio.
+
+
+9. Página oficial
+
+https://github.com/Thryki/Iryx-Web-Browser
+https://www.iryxia.com
+
+
+------------------------------------------------------------------------------
+English summary (the Portuguese text above prevails)
+
+Iryx Web Browser is proprietary software of IRYX LTDA. You may download it
+from the official page and use it for free. You may not copy, redistribute,
+sell, modify, decompile or build on it, and you may not use the Iryx name or
+brand. Third-party components keep their own licenses. Brazilian law applies.
